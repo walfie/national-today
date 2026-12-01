@@ -3,6 +3,10 @@
   "day": 1,
   "holidays": [
     {
+      "title": "Giving Tuesday",
+      "description": null
+    },
+    {
       "title": "World AIDS Day",
       "description": null
     },
@@ -12,6 +16,10 @@
     },
     {
       "title": "Central African Republic Republic Day",
+      "description": null
+    },
+    {
+      "title": "Chatham Islands Anniversary Day",
       "description": null
     },
     {
@@ -43,10 +51,6 @@
       "description": null
     },
     {
-      "title": "National Package Protection Day",
-      "description": null
-    },
-    {
       "title": "National Peppermint Bark Day",
       "description": null
     },
@@ -55,19 +59,11 @@
       "description": null
     },
     {
-      "title": "Portugal Independence Day",
-      "description": null
-    },
-    {
       "title": "Portugal Restoration of Independence Day",
       "description": null
     },
     {
       "title": "Prisoners for Peace Day",
-      "description": null
-    },
-    {
-      "title": "Rockefeller Center Christmas Tree Lighting",
       "description": null
     },
     {
@@ -84,6 +80,10 @@
     },
     {
       "title": "State Inauguration Day in Nagaland",
+      "description": null
+    },
+    {
+      "title": "Walt Disney Day",
       "description": null
     }
   ]
