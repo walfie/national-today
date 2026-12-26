@@ -1,0 +1,54 @@
+{
+  "month": "dec",
+  "day": 3,
+  "holidays": [
+    {
+      "title": "International Day of Persons with Disabilities",
+      "description": null
+    },
+    {
+      "title": "Celebrate Shelter Pets Day",
+      "description": null
+    },
+    {
+      "title": "Choose Women Wednesday",
+      "description": null
+    },
+    {
+      "title": "Day of Navarre",
+      "description": null
+    },
+    {
+      "title": "Feast of St. Francis Xavier",
+      "description": null
+    },
+    {
+      "title": "Let’s Hug Day",
+      "description": null
+    },
+    {
+      "title": "National Green Bean Casserole Day",
+      "description": null
+    },
+    {
+      "title": "National Heather Day",
+      "description": null
+    },
+    {
+      "title": "National Make a Gift Day",
+      "description": null
+    },
+    {
+      "title": "National Package Protection Day",
+      "description": null
+    },
+    {
+      "title": "National Roof Over Your Head Day",
+      "description": null
+    },
+    {
+      "title": "Rockefeller Center Christmas Tree Lighting",
+      "description": null
+    }
+  ]
+}
